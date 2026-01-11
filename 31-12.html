@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>31-12-25 Task (1-50) </title>
+
+<style>
+body{font-family:Arial;padding:20px}
+.box{border:1px solid #ccc;padding:10px;margin:10px 0}
+ul{color:blue}
+.card{border:1px solid #aaa;padding:10px;width:150px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.modal{display:none;position:fixed;top:30%;left:40%;background:#fff;border:1px solid;padding:20px}
+footer{background:#333;color:white;text-align:center;padding:10px}
+.active{color:red}
+</style>
+</head>
+
+<body onload="loadMsg()">
+
+<!-- 1 -->
+ <h1>Task 1</h1>
+<h2 id="name" onclick="this.style.color='red'">Kavi</h2>
+
+<!-- 2 -->
+ <h1>Task 2</h1>
+<button onclick="alert('Hello')">Button 1</button>
+<button onclick="alert('Welcome')">Button 2</button>
+
+<!-- 3 -->
+ <h1>Task 3</h1>
+<input id="inp"><button onclick="alert(inp.value)">Show</button>
+
+<!-- 4 -->
+ <h1>Task 4</h1>
+<div class="box" onmouseenter="this.style.background='yellow'">Hover me</div>
+
+<!-- 5 -->
+ <h1>Task 5</h1>
+<form id="f">
+<input><input>
+<button onclick="f.reset()">Reset</button>
+</form>
+
+<!-- 6 -->
+ <h1>Task 6</h1>
+<img id="img" src="https://via.placeholder.com/100">
+<button onclick="img.style.display='none'">Hide</button>
+<button onclick="img.style.display='block'">Show</button>
+
+<!-- 7 -->
+ <h1>Task 7</h1>
+<p id="p">Text</p>
+<button onclick="p.style.fontWeight='bold'">Bold</button>
+
+<!-- 8 -->
+ <h1>Task 8</h1>
+<ul><li>One</li><li>Two</li></ul>
+
+<!-- 9 -->
+ <h1>Task 9</h1>
+<input oninput="count.textContent=this.value.length">
+<p id="count">0</p>
+
+<!-- 10 -->
+ <h1>Task 10</h1>
+<button onclick="p.classList.toggle('box')">Toggle Text</button>
+
+<!-- 11 -->
+ <h1>Task 11</h1>
+<input style="border:2px solid" onfocus="this.style.borderColor='red'">
+
+<!-- 12 -->
+ <h1>Task 12</h1>
+<p id="day"></p>
+
+<!-- 13 -->
+ <h1>Task 13</h1>
+<input type="checkbox" onchange="btn13.disabled=!this.checked">
+<button id="btn13" disabled>Enabled</button>
+
+<!-- 14 -->
+ <h1>Task 14</h1>
+<button onclick="p.style.fontFamily='Courier'">Font</button>
+
+<!-- 15 -->
+ <h1>Task 15</h1>
+<div class="card">Card Layout</div>
+
+<!-- 16 -->
+ <h1>Task 16</h1>
+<form onsubmit="return confirm('Submit?')">
+<button>Submit</button>
+</form>
+
+<!-- 17 -->
+ <h1>Task 17</h1>
+<input id="a" oninput="b.value=a.value">
+<input id="b">
+
+<!-- 18 -->
+ <h1>Task 18</h1>
+<button onclick="p.textContent=''">Clear Text</button>
+
+<!-- 19 -->
+ <h1>Task 19</h1>
+<input id="num"><button onclick="alert(num.value%2==0?'Even':'Odd')">Check</button>
+
+<!-- 20 -->
+ <h1>Task 20</h1>
+<select onchange="document.body.style.background=this.value">
+<option value="">Select</option>
+<option value="pink">Pink</option>
+<option value="lightblue">Blue</option>
+</select>
+
+<!-- 21 -->
+ <h1>Task 21</h1>
+<input onblur="alert(this.value.length)">
+
+<!-- 22 -->
+ <h1>Task 22</h1>
+<button disabled>Disabled</button>
+
+<!-- 23 -->
+ <h1>Task 23</h1>
+<button onclick="this.classList.add('box','active')">Add Class</button>
+
+<!-- 24 -->
+ <h1>Task 24</h1>
+<footer>Footer Section</footer>
+
+<!-- 25 -->
+ <h1>Task 25</h1>
+<script>function loadMsg(){alert("Page Loaded")}</script>
+
+<!-- 26 -->
+ <h1>Task 26</h1>
+<input oninput="this.value=this.value.replace(/[^0-9]/g,'')">
+
+<!-- 27 -->
+ <h1>Task 27</h1>
+<ul id="list"><li onclick="this.remove()">Click me</li></ul>
+
+<!-- 28 -->
+ <h1>Task 28</h1>
+<input id="pw" oninput="warn.textContent=pw.value.length<8?'Too short':''">
+<p id="warn"></p>
+
+<!-- 29 -->
+ <h1>Task 29</h1>
+<div class="grid"><div>A</div><div>B</div></div>
+
+<!-- 30 -->
+ <h1>Task 30</h1>
+<button onclick="changeAll()">Change Style</button>
+
+<!-- 31 -->
+ <h1>Task 31</h1>
+<input id="user"><button onclick="save()">Save</button>
+<p id="showUser"></p>
+
+<!-- 32 -->
+ <h1>task 32</h1>
+<script>document.addEventListener("contextmenu",e=>e.preventDefault())</script>
+
+<!-- 33 -->
+ <h1>Task 33</h1>
+<textarea onblur="alert((this.value.match(/[aeiou]/gi)||[]).length)"></textarea>
+
+<!-- 34 -->
+ <h1>Task 34</h1>
+<button onclick="modal.style.display='block'">Open Modal</button>
+<div id="modal" class="modal">
+Hello <button onclick="modal.style.display='none'">Close</button>
+</div>
+
+<!-- 35 -->
+ <h1>Task 35</h1>
+<input id="nums"><button onclick="alert(nums.value.split(',').sort())">Sort</button>
+
+<!-- 36 -->
+ <h1>Task 36</h1>
+<select onchange="img.src=this.value">
+<option value="https://via.placeholder.com/100">Img1</option>
+<option value="https://via.placeholder.com/100/ff0000">Img2</option>
+</select>
+
+<!-- 37 -->
+ <h1>Task 37</h1>
+<nav>
+<span onclick="setActive(this)">Home</span>
+<span onclick="setActive(this)">About</span>
+</nav>
+
+<!-- 38 -->
+ <h1>Task 38</h1>
+<input id="p1"><input id="p2">
+<button onclick="alert(p1.value==p2.value)">Check</button>
+
+<!-- 39 -->
+ <h1>Task 39</h1>
+<input maxlength="5" oninput="alert(this.value.length==5?'Limit reached':'')">
+
+<!-- 40 -->
+ <h1>Task 40</h1>
+<button onclick="document.getElementById('bottom').scrollIntoView()">Scroll</button>
+<div style="height:300px"></div>
+<p id="bottom">Bottom</p>
+
+<!-- 41 -->
+ <h1>Task 41</h1>
+<form onsubmit="event.preventDefault();console.log(this.elements)">
+<button>Log</button>
+</form>
+
+<!-- 42 -->
+ <h1>Task 42</h1>
+<button onclick="this.textContent=this.textContent=='ON'?'OFF':'ON'">ON</button>
+
+<!-- 43 -->
+ <h1>Task 43</h1>
+<h4 onclick="ans.classList.toggle('box')">FAQ</h4>
+<p id="ans">Answer</p>
+
+<!-- 44 -->
+ <h1>Task 44</h1>
+<p oncopy="alert('Copied!')">Copy this text</p>
+
+<!-- 45 -->
+ <h1>Task 45</h1>
+<input onblur="this.value=this.value.toUpperCase()">
+
+<!-- 46 -->
+ <h1>Task 46</h1>
+<textarea onblur="alert(this.value.trim().split(/\s+/).length)"></textarea>
+
+<!-- 47 -->
+ <h1>Task 47</h1>
+<button onclick="document.querySelectorAll('input').forEach(i=>i.disabled=true)">Disable All</button>
+
+<!-- 48 -->
+ <h1>Task 48</h1>
+<header>Header</header>
+<section>Section</section>
+<footer>Footer</footer>
+
+<!-- 49 -->
+ <h1>Task 49</h1>
+<form onsubmit="event.preventDefault();alert('Success')">
+<button>Submit</button>
+</form>
+
+<!-- 50 -->
+ <h1>Task 50</h1>
+<button onclick="document.title='New Title'">Change Title</button>
+
+<script>
+day.textContent=new Date().toLocaleString('en',{weekday:'long'})
+function changeAll(){document.querySelectorAll('div').forEach(d=>d.style.color='green')}
+function save(){localStorage.setItem('user',user.value);showUser.textContent=user.value}
+showUser.textContent=localStorage.getItem('user')
+function setActive(el){document.querySelectorAll('span').forEach(s=>s.classList.remove('active'));el.classList.add('active')}
+</script>
+
+</body>
+</html>
